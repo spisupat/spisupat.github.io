@@ -103,6 +103,14 @@ footer * {
   font-size: 0.875em;
 }
 
+footer .human-badge {
+  display: block;
+  margin-top: 1em;
+  margin-bottom: 2.5em;
+  height: 31px;
+  width: 88px;
+}
+
 /* Mobile accessibility */
 nav a {
   padding: 3px 0;
